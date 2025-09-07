@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Programme d'Affiliation Trading - Devenez Partenaire Sirius Circle</title>
+    <meta name="description" content="Rejoignez le programme d'affiliation de Sirius Circle. Monétisez votre audience et générez des revenus récurrents en recommandant notre solution de trading.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        /* === RESET & VARIABLES === */
+        :root {
+            --gold: #D4AF37; /* Un doré premium */
+            --dark-blue: #1A202C; /* Un bleu nuit/gris foncé */
+            --light-gray: #F7FAFC;
+            --white: #FFFFFF;
+            --text-color: #4A5568;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--white);
+            color: var(--text-color);
+            line-height: 1.7;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        section {
+            padding: 80px 0;
+        }
+        h1, h2, h3 {
+            font-weight: 700;
+            color: var(--dark-blue);
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+        h1 { font-size: 2.8rem; }
+        h2 { font-size: 2.2rem; text-align: center; }
+        p { margin-bottom: 15px; }
+
+        /* === BOUTON === */
+        .btn {
+            display: inline-block;
+            background-color: var(--gold);
+            color: var(--dark-blue);
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.3);
+        }
+
+        /* === SECTION HERO === */
+        .hero {
+            background-image: linear-gradient(rgba(26, 32, 44, 0.8), rgba(26, 32, 44, 0.8)), url('https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&q=80&w=2070'); /* REMPLACER PAR VOTRE IMAGE */
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            text-align: center;
+            padding: 120px 0;
+        }
+        .hero h1 { color: var(--white); }
+        .hero h2 { color: var(--white); font-size: 1.5rem; font-weight: 400; max-width: 700px; margin: 0 auto 30px auto; }
+        
+        /* === SECTION AVANTAGES === */
+        .advantages { background-color: var(--light-gray); }
+        .advantages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+            text-align: center;
+        }
+        .advantage-card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+        .advantage-card i {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+        .advantage-card h3 { font-size: 1.3rem; }
+
+        /* === SECTION PROCESSUS === */
+        .process-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            margin-top: 60px;
+            text-align: center;
+        }
+        .process-step { position: relative; }
+        .process-step h3 { font-size: 1.3rem; }
+        .process-step .step-number {
+            display: inline-block;
+            width: 50px;
+            height: 50px;
+            line-height: 50px;
+            border-radius: 50%;
+            background-color: var(--gold);
+            color: var(--dark-blue);
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        /* === SECTION TÉMOIGNAGE === */
+        .testimonial { background-color: var(--dark-blue); }
+        .testimonial-content {
+            background-color: var(--white);
+            padding: 50px;
+            border-radius: 10px;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+        .testimonial-content::before {
+            content: '\f10d';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            font-size: 3rem;
+            color: var(--gold);
+            position: absolute;
+            top: 20px;
+            left: 30px;
+            opacity: 0.2;
+        }
+        .testimonial-content img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 3px solid var(--gold);
+        }
+        .testimonial-content p { font-size: 1.2rem; font-style: italic; margin-bottom: 20px; }
+        .testimonial-author { font-weight: 600; }
+        .testimonial-author span { display: block; font-weight: 400; font-style: italic; font-size: 0.9rem; }
+
+        /* === SECTION FAQ === */
+        .faq { background-color: var(--light-gray); }
+        .faq-container { max-width: 800px; margin: 60px auto 0 auto; }
+        details {
+            background: var(--white);
+            border-radius: 8px;
+            margin-bottom: 10px;
+            padding: 15px 20px;
+            border: 1px solid #e2e8f0;
+        }
+        summary {
+            font-weight: 600;
+            color: var(--dark-blue);
+            cursor: pointer;
+            list-style: none; /* Hide default marker */
+        }
+        summary::-webkit-details-marker { display: none; }
+        summary::after {
+            content: '+';
+            float: right;
+            font-size: 1.5rem;
+        }
+        details[open] summary::after { content: '-'; }
+        details div { padding-top: 15px; }
+
+        /* === SECTION CTA FINAL === */
+        .cta { background-color: var(--dark-blue); text-align: center; }
+        .cta h2 { color: var(--white); }
+        .cta p { color: #A0AEC0; max-width: 500px; margin: 0 auto 30px auto; }
+
+        /* === FOOTER === */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: var(--dark-blue);
+            color: var(--light-gray);
+            font-size: 0.9rem;
+        }
+
+        /* === RESPONSIVE === */
+        @media (min-width: 768px) {
+            h1 { font-size: 3.5rem; }
+            h2 { font-size: 2.5rem; }
+            .process-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Devenez Partenaire Sirius Circle</h1>
+            <h2>Monétisez votre audience et générez des revenus récurrents grâce à notre programme d'affiliation en trading.</h2>
+            <a href="#formulaire" class="btn">Devenir Affilié Gratuitement</a>
+        </div>
+    </section>
+
+    <section class="advantages">
+        <div class="container">
+            <h2>Un Partenariat Gagnant-Gagnant, Conçu pour Votre Succès</h2>
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <i class="fa-solid fa-rocket"></i>
+                    <h3>Commissions Attractives</h3>
+                    <p>Recevez jusqu'à 30% de commission à vie sur chaque abonnement généré. Nos paliers évolutifs sont conçus pour récompenser votre performance et votre fidélité.</p>
+                </div>
+                <div class="advantage-card">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <h3>Suivi Transparent</h3>
+                    <p>Accédez à un tableau de bord partenaire intuitif pour suivre en temps réel vos clics, vos conversions et l'évolution de vos gains. Transparence totale, 24/7.</p>
+                </div>
+                <div class="advantage-card">
+                    <i class="fa-solid fa-hands-helping"></i>
+                    <h3>Support Dédié</h3>
+                    <p>Notre équipe est à vos côtés. Profitez d'un support réactif et accédez à un kit marketing complet (bannières, logos, etc.) pour maximiser votre taux de conversion.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="process">
+        <div class="container">
+            <h2>Lancez-vous en 3 Étapes Simples</h2>
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <h3>Inscrivez-vous</h3>
+                    <p>Remplissez notre formulaire en moins de 2 minutes. Votre candidature est examinée et approuvée rapidement par notre équipe.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <h3>Partagez</h3>
+                    <p>Obtenez votre lien d'affilié unique et utilisez nos ressources marketing pour le promouvoir auprès de votre audience.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <h3>Encaissez</h3>
+                    <p>Recevez vos paiements de manière ponctuelle chaque mois, directement sur le compte de votre choix.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonial">
+        <div class="container">
+            <div class="testimonial-content">
+                <img src="https://i.pravatar.cc/150?img=5" alt="Photo de Marc D.">
+                <p>"Le programme d'affiliation de Sirius Circle est de loin le plus transparent et le plus rentable que j'ai pu tester. Le tableau de bord est limpide et les paiements sont toujours à l'heure. Un must pour quiconque a une audience dans la finance."</p>
+                <div class="testimonial-author">
+                    Marc D.
+                    <span>Blogueur Trading & Finance</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="faq">
+        <div class="container">
+            <h2>Questions Fréquentes</h2>
+            <div class="faq-container">
+                <details>
+                    <summary>Quel est le montant minimum pour être payé ?</summary>
+                    <div><p>Le seuil de paiement minimum est de 100€. Dès que vos commissions atteignent ce montant, vous êtes éligible pour un paiement le mois suivant.</p></div>
+                </details>
+                <details>
+                    <summary>Combien de temps le cookie de suivi est-il actif ?</summary>
+                    <div><p>Notre cookie de suivi est actif pendant 60 jours. Cela signifie que si un utilisateur clique sur votre lien et s'abonne dans les 60 jours, la commission vous sera attribuée.</p></div>
+                </details>
+                <details>
+                    <summary>Fournissez-vous du matériel promotionnel ?</summary>
+                    <div><p>Oui ! Dès votre inscription, vous aurez accès à un kit marketing complet incluant des bannières de différentes tailles, des logos, et des modèles d'e-mails pour vous aider à démarrer rapidement.</p></div>
+                </details>
+                <details>
+                    <summary>Pour qui ce programme d'affiliation trading est-il idéal ?</summary>
+                    <div><p>Notre programme est parfait pour les blogueurs, les influenceurs sur les réseaux sociaux, les youtubeurs, les formateurs en finance, les experts en trading et toute personne disposant d'une audience intéressée par les marchés financiers.</p></div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="formulaire" class="cta">
+        <div class="container">
+            <h2>Prêt à Générer vos Premiers Revenus ?</h2>
+            <p>Rejoignez des dizaines de partenaires qui nous font déjà confiance. L'inscription est rapide, gratuite et sans engagement.</p>
+            <a href="#" class="btn">Je M'inscris au Programme Partenaire</a>
+            </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Sirius Circle. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
